@@ -1,0 +1,148 @@
+2026-06-25 18:02:04,454 | INFO | cyberbot | Starting CyberNews bot (polling)…
+2026-06-25 18:02:04,845 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getMe "HTTP/1.1 200 OK"
+2026-06-25 18:02:04,846 | INFO | db | Database initialised at cyberbot.db
+2026-06-25 18:02:04,846 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-25 18:02:04,847 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-25 18:02:04,848 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-25 18:02:04,848 | INFO | apscheduler.scheduler | Added job "fetch_and_send" to job store "default"
+2026-06-25 18:02:04,848 | INFO | apscheduler.scheduler | Added job "check_poc_exploits" to job store "default"
+2026-06-25 18:02:04,848 | INFO | apscheduler.scheduler | Added job "send_daily_digest" to job store "default"
+2026-06-25 18:02:04,848 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-25 18:02:04,848 | INFO | scheduler | Scheduler started: RSS every 30m, PoC every 120m, digest at 08:00 UTC
+2026-06-25 18:02:04,848 | INFO | cyberbot | CyberNews bot ready. Target chat: 917537596
+2026-06-25 18:02:04,930 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/deleteWebhook "HTTP/1.1 200 OK"
+2026-06-25 18:02:04,937 | INFO | apscheduler.scheduler | Scheduler started
+2026-06-25 18:02:04,937 | INFO | telegram.ext.Application | Application started
+2026-06-25 18:02:14,896 | INFO | apscheduler.executors.default | Running job "fetch_and_send (trigger: interval[0:30:00], next run at: 2026-06-25 15:32:14 UTC)" (scheduled at 2026-06-25 15:02:14.846608+00:00)
+2026-06-25 18:02:15,275 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:02:15,711 | WARNING | fetcher | Feed NVD CVE Feed returned HTTP 404
+2026-06-25 18:02:18,330 | INFO | fetcher | Fetched 349 new items across 21 feeds
+2026-06-25 18:02:18,652 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:20,312 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:21,962 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:23,646 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:25,362 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:02:25,396 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:27,104 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:28,769 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:30,432 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:32,121 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:33,857 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:34,852 | INFO | apscheduler.executors.default | Running job "check_poc_exploits (trigger: interval[2:00:00], next run at: 2026-06-25 17:02:34 UTC)" (scheduled at 2026-06-25 15:02:34.846608+00:00)
+2026-06-25 18:02:35,240 | WARNING | poc_tracker | GitHub search returned HTTP 401
+2026-06-25 18:02:35,242 | WARNING | poc_tracker | GitHub search returned HTTP 401
+2026-06-25 18:02:35,243 | INFO | poc_tracker | Discovered 0 new PoC repos
+2026-06-25 18:02:35,243 | INFO | scheduler | check_poc_exploits: sent 0 alerts
+2026-06-25 18:02:35,244 | INFO | apscheduler.executors.default | Job "check_poc_exploits (trigger: interval[2:00:00], next run at: 2026-06-25 17:02:34 UTC)" executed successfully
+2026-06-25 18:02:35,564 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:02:35,567 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:37,225 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:38,884 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:40,551 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:42,196 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:43,935 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:45,612 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:45,639 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:02:47,376 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:49,037 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:50,694 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:02:52,355 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:54,001 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:55,733 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:55,741 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:02:57,393 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:02:59,038 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:00,820 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:02,466 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:04,156 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:05,818 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:03:05,961 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:07,622 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:09,282 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:10,924 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:12,574 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:14,225 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:15,867 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:15,898 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:03:17,519 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:19,285 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:20,937 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:22,581 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:24,223 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:25,873 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:25,996 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:03:27,721 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:29,368 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:31,013 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:32,707 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:34,375 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:36,072 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:03:36,110 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:37,760 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:39,551 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:41,194 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:42,912 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:44,567 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:46,149 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:03:46,198 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:47,839 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:49,493 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:03:51,166 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:52,809 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:54,476 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:56,291 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:03:56,294 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:57,960 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:03:59,774 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:01,444 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:03,110 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:04,766 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:06,376 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:04:06,449 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:08,202 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:09,866 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:11,605 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:13,369 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:15,032 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:16,465 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:04:16,874 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 400 Bad Request"
+2026-06-25 18:04:16,874 | WARNING | scheduler | Photo send failed (Wrong remote file identifier specified: wrong padding length); falling back to text
+2026-06-25 18:04:17,079 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:19,333 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:20,994 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:22,664 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:24,922 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 400 Bad Request"
+2026-06-25 18:04:24,924 | WARNING | scheduler | Photo send failed (Wrong remote file identifier specified: wrong padding length); falling back to text
+2026-06-25 18:04:25,069 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:26,600 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:04:26,714 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:28,340 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:30,006 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:31,661 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 400 Bad Request"
+2026-06-25 18:04:31,662 | WARNING | scheduler | Photo send failed (Wrong type of the web page content); falling back to text
+2026-06-25 18:04:31,822 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendMessage "HTTP/1.1 200 OK"
+2026-06-25 18:04:33,464 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:35,182 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:36,698 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:04:36,821 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:38,470 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:40,129 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:41,880 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:43,745 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:45,459 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:46,774 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:04:47,107 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:48,762 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:50,438 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/sendPhoto "HTTP/1.1 200 OK"
+2026-06-25 18:04:51,075 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8977633739:AAGPKf91u_SsjQ-VM98M7YuOzYslOnCvaPM/getUpdates "HTTP/1.1 200 OK"
+2026-06-25 18:04:51,076 | INFO | telegram.ext.Application | Application is stopping. This might take a moment.
+2026-06-25 18:04:51,076 | INFO | apscheduler.scheduler | Scheduler has been shut down
+2026-06-25 18:04:51,087 | INFO | telegram.ext.Application | Application.stop() complete
+2026-06-25 18:04:51,106 | ERROR | asyncio | Task was destroyed but it is pending!
+task: <Task pending name='Task-9' coro=<run_coroutine_job() running at /home/muwafak/Desktop/CyberSec/Projects/News_bot/cyberbot/.venv/lib/python3.13/site-packages/apscheduler/executors/base_py3.py:30> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[AsyncIOExecutor._do_submit_job.<locals>.callback() at /home/muwafak/Desktop/CyberSec/Projects/News_bot/cyberbot/.venv/lib/python3.13/site-packages/apscheduler/executors/asyncio.py:35]>
+2026-06-25 18:04:51,106 | ERROR | apscheduler.executors.default | Job "fetch_and_send (trigger: interval[0:30:00], next run at: 2026-06-25 15:32:14 UTC)" raised an exception
+Traceback (most recent call last):
+  File "/home/muwafak/Desktop/CyberSec/Projects/News_bot/cyberbot/.venv/lib/python3.13/site-packages/apscheduler/executors/base_py3.py", line 30, in run_coroutine_job
+    retval = await job.func(*job.args, **job.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+GeneratorExit
